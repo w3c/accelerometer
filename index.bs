@@ -296,19 +296,20 @@ regardless of the [=dom screen=] orientation (see figure below).
 
 The <dfn export>screen coordinate system</dfn> is defined as a three dimensional
 Cartesian coordinate system (x, y, z), which is bound to the [=dom screen=].
-The origin of the [=screen coordinate system=] in the center
+The origin of the [=screen coordinate system=] is the center
 of the [=dom screen=]. The Y-axis always points towards the top of the [=dom screen=],
 the X-axis points towards the right of the [=dom screen=] and Z-axis is the
-vector product of X and Y axes and it and it points outwards from the [=dom screen=],
+vector product of X and Y axes and it points outwards from the [=dom screen=],
 and towards the viewer (see figure below).
 
 <img src="images/screen_coordinate_system.svg" onerror="if (/\.svg$/.test(this.src)) this.src='images/screen_coordinate_system.png'" style="display: block;margin: auto;" alt="Screen coordinate system.">
 
-The main difference between the [=device coordinate system=] and the [=screen coordinate system=],
-is that the [=screen coordinate system=] always follows the [=dom screen=] orientation,
-i.e. it will swap X and Y axes in relation to the device if the [=current orientation type=]
-changes. In contrast, the [=device coordinate system=] will always remain stationary relative to
-the device.
+The [=screen coordinate system=] follows the [=dom screen=] orientation,
+whereas the [=device coordinate system=] remains stationary relative to the device.
+A change in the [=current orientation type=] can correspond to a quarter turn
+or a half turn. A quarter turn exchanges the X and Y axes and reverses the
+direction of one of them. A half turn reverses the directions of both axes
+without exchanging them.
 
 API {#api}
 ===
